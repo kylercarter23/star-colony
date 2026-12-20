@@ -1,0 +1,6 @@
+{
+  "appId": "com.starcolony.game",
+  "appName": "Star Colony",
+  "webDir": "dist",
+  "ios": { "contentInset": "always" }
+}
